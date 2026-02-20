@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Mobs of Mythology: Sporelings",
+  "entity.myth_sporelings.sporeling": "Esporos",
+  "item.myth_sporelings.sporeling_spawn_egg": "Ovo Gerador de Esporos",
+  "config.screen.myth_sporelings": "Opções do Mobs of Mythology: Sporelings",
+  "config.myth_sporelings.option.sporelingHealth": "Vida do Esporos",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Taxa de Geração do Esporos",
+  "config.myth_sporelings.option.redSporelingLines": "Falas do Esporos Vermelho",
+  "config.myth_sporelings.option.brownSporelingLines": "Falas do Esporos Marrom"
+}

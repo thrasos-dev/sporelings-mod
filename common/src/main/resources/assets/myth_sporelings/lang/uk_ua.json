@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Мітичні моби: Споровички",
+  "entity.myth_sporelings.sporeling": "Споровичок",
+  "item.myth_sporelings.sporeling_spawn_egg": "Яйце виклику споровичка",
+  "config.screen.myth_sporelings": "Параметри мітичних моб: Споровички",
+  "config.myth_sporelings.option.sporelingHealth": "Здоров'я споровичка",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Вага появи споровичка",
+  "config.myth_sporelings.option.redSporelingLines": "Червоні лінії від споровичка",
+  "config.myth_sporelings.option.brownSporelingLines": "Коричневі лінії від споровичка"
+}

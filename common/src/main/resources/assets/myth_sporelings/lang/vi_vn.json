@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Mobs of Mythology: Sporelings",
+  "entity.myth_sporelings.sporeling": "Bào tử con",
+  "item.myth_sporelings.sporeling_spawn_egg": "Trứng Bào tử con",
+  "config.screen.myth_sporelings": "Tùy chọn Mobs of Mythology: Sporelings",
+  "config.myth_sporelings.option.sporelingHealth": "Máu của Bào tử con",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Tần suất xuất hiện của Bào tử con",
+  "config.myth_sporelings.option.redSporelingLines": "Vân đỏ từ Bào tử con",
+  "config.myth_sporelings.option.brownSporelingLines": "Vân nâu từ Bào tử con"
+}

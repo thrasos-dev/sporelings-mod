@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Mobs of Mythology: Sporelings",
+  "entity.myth_sporelings.sporeling": "Sporeling",
+  "item.myth_sporelings.sporeling_spawn_egg": "Sporeling Spawn Egg",
+  "config.screen.myth_sporelings": "Mobs of Mythology: Sporelings Config",
+  "config.myth_sporelings.option.sporelingHealth": "Sporeling Health",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Sporeling Spawn Weight",
+  "config.myth_sporelings.option.redSporelingLines": "Red Sporeling Lines",
+  "config.myth_sporelings.option.brownSporelingLines": "Brown Sporeling Lines"
+}

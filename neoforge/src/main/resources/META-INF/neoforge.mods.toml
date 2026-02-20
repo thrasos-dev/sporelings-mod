@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "GPL-3.0"
+
+[[mods]]
+logoFile = "icon.png"
+modId = "myth_sporelings"
+version = "${version}"
+displayName = "Mobs of Mythology: Sporelings"
+authors = "kyber-6"
+description = '''
+Sporelings from Mobs of Mythology
+'''
+
+[[dependencies.myth_sporelings]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.myth_sporelings]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.myth_sporelings]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.myth_sporelings]]
+modId = "azurelib"
+type = "required"
+versionRange = "[2.3.0,)"
+ordering = "NONE"
+side = "BOTH"
+

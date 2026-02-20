@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Мистические существа: Споровики",
+  "entity.myth_sporelings.sporeling": "Молодой спорофит",
+  "item.myth_sporelings.sporeling_spawn_egg": "Яйцо призыва молодого спорофита",
+  "config.screen.myth_sporelings": "Настройки Мистические существа: Споровики",
+  "config.myth_sporelings.option.sporelingHealth": "Здоровье молодого спорофита",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Весовое значение появления молодого спорофита",
+  "config.myth_sporelings.option.redSporelingLines": "Красные линии от молодого спорофита",
+  "config.myth_sporelings.option.brownSporelingLines": "Коричневые линии от молодого спорофита"
+}

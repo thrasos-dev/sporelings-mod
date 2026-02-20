@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "神话生物: 孢子生物",
+  "entity.myth_sporelings.sporeling": "孢子生物",
+  "item.myth_sporelings.sporeling_spawn_egg": "孢子生物刷怪蛋",
+  "config.screen.myth_sporelings": "神话生物: 孢子生物配置",
+  "config.myth_sporelings.option.sporelingHealth": "孢子生物生命值",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "孢子生物生成权重",
+  "config.myth_sporelings.option.redSporelingLines": "红色孢子生物数量",
+  "config.myth_sporelings.option.brownSporelingLines": "棕色孢子生物数量"
+}

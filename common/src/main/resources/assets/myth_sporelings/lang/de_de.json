@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Mythische Mobs: Sporenlinge",
+  "entity.myth_sporelings.sporeling": "Sporenling",
+  "item.myth_sporelings.sporeling_spawn_egg": "Sporenling Spawn Ei",
+  "config.screen.myth_sporelings": "Mythische Mobs: Sporenlinge Optionen",
+  "config.myth_sporelings.option.sporelingHealth": "Sporenling Leben",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Sporenling Spawn Gewicht",
+  "config.myth_sporelings.option.redSporelingLines": "Roter Sporenling Linien",
+  "config.myth_sporelings.option.brownSporelingLines": "Brauner Sporenling Linien"
+}

@@ -1,0 +1,10 @@
+{
+  "category.myth_sporelings": "Mobs of Mythology: Sporelings",
+  "entity.myth_sporelings.sporeling": "Σπορίδιο",
+  "item.myth_sporelings.sporeling_spawn_egg": "Αυγό Γέννησης Σπορίδιου",
+  "config.screen.myth_sporelings": "Ρυθμίσεις Mobs of Mythology: Sporelings",
+  "config.myth_sporelings.option.sporelingHealth": "Ζωή Σπορίδιου",
+  "config.myth_sporelings.option.sporelingSpawnWeight": "Ρυθμός Γέννησης Σπορίδιου",
+  "config.myth_sporelings.option.redSporelingLines": "Λόγια Κόκκινου Σπορίδιου",
+  "config.myth_sporelings.option.brownSporelingLines": "Λόγια Καφέ Σπορίδιου"
+}
